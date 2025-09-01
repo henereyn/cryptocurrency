@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <title>Курс криптовалют</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="" class="header__title">Курс криптовалют</a>
+            
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="main__title">Текущий курс криптовалют</div>
+            <hr>
+            <div class="main__currency">
+                <div class="currency">
+                    <div class="currency__name">
+                        <img src="img/Btc.svg" alt="btcicon" class="currency__ico">
+                        BTC
+                    </div>
+                    <div class="currency__price">
+                        <h3 id="btcprice">---</h3>
+                        <p>За последние 24 часа:</p>
+                        <span id="btcpricediff"></span>
+                    </div>
+                </div>
+                <div class="currency">
+                    <div class="currency__name">
+                        <img src="img/Eth.svg" alt="ethicon" class="currency__ico">
+                        ETH
+                    </div>
+                    <div class="currency__price">
+                        <h3 id="ethprice">---</h3>
+                        <p>За последние 24 часа:</p>
+                        <span id="ethpricediff"></span>
+                    </div>
+                </div>
+                <div class="currency">
+                    <div class="currency__name">
+                        <img src="img/Bnb.svg" alt="bnbicon" class="currency__ico">
+                        BNB
+                    </div>
+                    <h3 id="bnbprice">---</h3>
+                        <p>За последние 24 часа:</p>
+                        <span id="bnbpricediff"></span>
+                </div>
+                <div class="currency">
+                    <div class="currency__name">
+                        <img src="img/Sol.svg" alt="solicon" class="currency__ico">
+                        SOL
+                    </div>
+                    <h3 id="solprice">---</h3>
+                        <p>За последние 24 часа:</p>
+                        <span id="solpricediff"></span>
+                </div>
+                <div class="currency">
+                    <div class="currency__name">
+                        <img src="img/Xrp.svg" alt="xrpicon" class="currency__ico">
+                        XRP
+                    </div>
+                    <h3 id="xrpprice">---</h3>
+                        <p>За последние 24 часа:</p>
+                        <span id="xrppricediff"></span>
+                </div>
+            </div>
+            <small>Автобновление происходит каждые 30 сек.</small>
+        </div>
+        
+    </main>
+    <footer class="footer">
+            <div class="container">
+                <div class="footer__copyright">©"newspractice" Чернявский Илья, 2025</div>
+            </div>
+        </footer>
+    <script src="app.js"></script>
+</body>
+</html>
